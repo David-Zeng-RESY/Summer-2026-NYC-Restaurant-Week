@@ -1,2 +1,4 @@
 # Summer-2026-NYC-Restaurant-Week
-Hosting Summer 2026 NYC Restaurant Week Map
+Hosting NYC Restaurant Week Map for Summer 2026
+
+https://david-zeng-resy.github.io/Summer-2026-NYC-Restaurant-Week
